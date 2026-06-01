@@ -20,5 +20,7 @@ public class Tarea1Grupo3 {
                                             "Edad: " + edad + "\n" +
                                             "Email: " + email + "\n" +
                                             "Número de teléfono: " + telefono); 
+        
+        //cambios
     }
 }
